@@ -1,7 +1,10 @@
 node_modules/
 *.lock
+!devenv.lock
 .canopy/*.lock
 bun.lockb
 .DS_Store
 *.log
 *.tgz
+.devenv/
+.direnv/
